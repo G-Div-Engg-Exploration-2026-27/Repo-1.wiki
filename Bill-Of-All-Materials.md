@@ -1,10 +1,10 @@
 | Sl. No. | Component | Quantity | Estimated Price (₹) |
 | :---: | :--- | :---: | ---: |
-| 1 | Solution container | 1 | 100 |
-<img width="168" height="172" alt="image" src="https://github.com/user-attachments/assets/945f7785-b486-4c74-806b-486d97a4e6ac" />
+| 1 | Solution container | 1 | 100 |<img width="168" height="172" alt="image" src="https://github.com/user-attachments/assets/945f7785-b486-4c74-806b-486d97a4e6ac" />
 
-| 2 | Bubble ring / wand wheel | 1 | 200 |
-<img width="182" height="107" alt="image" src="https://github.com/user-attachments/assets/9028be60-f58a-42ff-bd6d-21e630754c7d" />
+
+| 2 | Bubble ring / wand wheel | 1 | 200 |<img width="182" height="107" alt="image" src="https://github.com/user-attachments/assets/9028be60-f58a-42ff-bd6d-21e630754c7d" />
+
 
 | 3 | Airflow source (DC fan) | 1 | 150 |
 <img width="180" height="181" alt="image" src="https://github.com/user-attachments/assets/ef22eb6d-4756-488d-9878-72b201b3f78d" />
@@ -20,7 +20,6 @@
 
 | 7 | Power supply (rechargeable battery) | 1 | 900 |
 <img width="257" height="116" alt="image" src="https://github.com/user-attachments/assets/c04014c8-d1e9-4f0c-af19-da888a3124cb" />
-
 
 | 8 | Frame and drip tray | 1 | 300 |
 | | **Total Estimated Cost** | | **₹2,430** |
