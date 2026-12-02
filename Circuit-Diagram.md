@@ -1,6 +1,7 @@
 ## Electronic Circuit Design: Cirkit Designer
 
-<img width="1536" height="1024" alt="AdobeExpressPhotos_c2811b2d45234bd8997a0ca6b72cab79_CopyEdited" src="https://github.com/user-attachments/assets/022b3640-19b0-4f49-af5c-e2e1a81979a0" />
+<img width="1536" height="1024" alt="AdobeExpressPhotos_aaf22bab6cad4f8682538c1bdd3484ff_CopyEdited" src="https://github.com/user-attachments/assets/db48316e-f90a-4a17-b450-82bc9c010bb6" />
+
 
 
 
