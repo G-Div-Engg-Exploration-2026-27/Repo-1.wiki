@@ -6,7 +6,7 @@
 
 ## Circuit Description:
 
-Circuit Description – Motorized Bubble Making Machine
+###  Motorized Bubble Making Machine
 The circuit is designed for a motorized bubble-making machine using an ESP32 DevKit, a 12V DC power supply, a two-channel relay module, an LM2596 buck converter, two DC gear motors, and a fan.
 
 ### 1. Power Supply Section
